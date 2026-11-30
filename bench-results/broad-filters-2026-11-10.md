@@ -1,6 +1,6 @@
 # Broad neural filters: a multi-way union and a gentler probe (10 Nov 2026)
 
-[#25](https://github.com/AustinPardosi/telusur/issues/25). Raw outputs:
+[#25](https://github.com/AustinPardosi-Backups/Telusur/issues/25). Raw outputs:
 
 - The sweep of the probe rule: [`b5-probe-sweep-2026-11-10.json`](b5-probe-sweep-2026-11-10.json)
 - B5 DBpedia: [`b5-filters-dbpedia-sqrt-2026-11-10.json`](b5-filters-dbpedia-sqrt-2026-11-10.json) (before: [`b5-filters-dbpedia-2026-11-10.json`](b5-filters-dbpedia-2026-11-10.json))

@@ -1,6 +1,6 @@
 # Why FineWeb neural recall was 0.82, and 512-dim codes (10 Nov 2026)
 
-[#23](https://github.com/AustinPardosi/telusur/issues/23). Raw outputs:
+[#23](https://github.com/AustinPardosi-Backups/Telusur/issues/23). Raw outputs:
 
 - B3 sweeps, 256-dim codes: [`b3-ann-fineweb-nq-2026-11-10.json`](b3-ann-fineweb-nq-2026-11-10.json), [`b3-ann-fineweb-holdout-2026-11-10.json`](b3-ann-fineweb-holdout-2026-11-10.json)
 - B3 sweep, 512-dim codes: [`b3-ann-fineweb-nq-c512-2026-11-10.json`](b3-ann-fineweb-nq-c512-2026-11-10.json)

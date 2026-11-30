@@ -1,6 +1,6 @@
 # A NEON rerank kernel and prefetch: narrow filters within 2x (10 Nov 2026)
 
-[#24](https://github.com/AustinPardosi/telusur/issues/24). Raw outputs:
+[#24](https://github.com/AustinPardosi-Backups/Telusur/issues/24). Raw outputs:
 
 - Rerank dot product, before and after: [`b1-rerank-dot-2026-11-10.txt`](b1-rerank-dot-2026-11-10.txt)
 - B5 DBpedia: [`b5-filters-dbpedia-2026-11-10.json`](b5-filters-dbpedia-2026-11-10.json) (before: [`b5-filters-dbpedia-2026-11-05.json`](b5-filters-dbpedia-2026-11-05.json))
@@ -82,7 +82,7 @@ Hybrid recall is unchanged from before (0.896 unfiltered, 1.000 on the narrow fi
 
 **PRD target met on both datasets:** at 1% selectivity neural search takes 1.61x unfiltered on DBpedia and 0.65x to 0.86x on FineWeb. Recall is the same as before to the 4th decimal: fused multiply-adds round differently from a multiply then an add, but not enough to change a top 10 here.
 
-**Broad filters got only a little faster** (10% and 50%), so they look worse next to the faster unfiltered search: they spend their time scanning codes, not reranking. That is [#25](https://github.com/AustinPardosi/telusur/issues/25).
+**Broad filters got only a little faster** (10% and 50%), so they look worse next to the faster unfiltered search: they spend their time scanning codes, not reranking. That is [#25](https://github.com/AustinPardosi-Backups/Telusur/issues/25).
 
 ## B3: unfiltered neural search on DBpedia
 

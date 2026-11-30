@@ -113,7 +113,7 @@ Everything in `data/` and `indexes/` is gitignored. Prep scripts in `scripts/` (
 
 ### Issue tracker
 
-Issues live in GitHub Issues on AustinPardosi/telusur, via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on AustinPardosi-Backups/Telusur, via the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

@@ -2,7 +2,7 @@
 
 Raw outputs: [`b4-ann-vs-others-2026-11-10.json`](b4-ann-vs-others-2026-11-10.json) (FAISS 1.15.1, hnswlib 0.8.0) and [`b4-telusur-2026-11-10.json`](b4-telusur-2026-11-10.json). Machine: Apple M4, 10 cores, 16 GB RAM, macOS, AC power. All engines ran in one session, after a cooldown, with no sleep.
 
-Same commands, setup and caveats as [the 7 Nov run](b4-ann-vs-others-2026-11-07.md). The rerun is for telusur's faster rerank ([#24](https://github.com/AustinPardosi/telusur/issues/24), [details](rerank-speedup-2026-11-10.md)): comparing a new telusur number with old numbers for the other engines would mix sessions.
+Same commands, setup and caveats as [the 7 Nov run](b4-ann-vs-others-2026-11-07.md). The rerun is for telusur's faster rerank ([#24](https://github.com/AustinPardosi-Backups/Telusur/issues/24), [details](rerank-speedup-2026-11-10.md)): comparing a new telusur number with old numbers for the other engines would mix sessions.
 
 | Engine                            | Setting                   | Recall@10, rerank / full GT | p50 ms | p99 ms | QPS, 4 / 10 threads | Index bytes          |
 | --------------------------------- | ------------------------- | --------------------------- | ------ | ------ | ------------------- | -------------------- |

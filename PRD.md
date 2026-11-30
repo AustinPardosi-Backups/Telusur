@@ -430,7 +430,7 @@ About 4 weeks. M1 to M3 alone is already a strong project; ship those first.
 | M6  | Comparisons (FAISS, Tantivy), README results, blog post, demo GIF       | 3    | B4, B9; README has no TBD left                                                                                |
 
 
-**Tickets:** the milestones are broken into GitHub issues under [#1](https://github.com/AustinPardosi/telusur/issues/1) (one per session, blockers first). Work those instead of this table.
+**Tickets:** the milestones are broken into GitHub issues under [#1](https://github.com/AustinPardosi-Backups/Telusur/issues/1) (one per session, blockers first). Work those instead of this table.
 
 ## 10. Repo layout
 
